@@ -25,7 +25,7 @@ Command | Usage
 ``` !mdv``` | Display local variables
 ```!strings``` | Dumps out all the strings
 ```!refs <addr>``` | Displays all references from and to the specified object (sosex)
-
+```!gcgen <objectAddr>``` | Displays the GC generation of the specified object (sosex)
 
 
 
@@ -36,7 +36,10 @@ Command | Usage
 ---     | ----- 
 ```!Threads [-live] [-special]``` | Show managed threads
 ```!clrstack [-a] [-p] [-l]``` | Display the managed call stack of the current thread
+```!dumpheap [-stat][-type]...``` | What\amount of objects and their taken space in the managed heap
 ```!mdso``` | Dumps object references on the stack and in CPU registers in the current context (SOSEX)
+```!eeheap -gc``` | Get managed heap sizes
+```!dumpgen <genNum>``` | Dumps the contents of the specified generation (sosex) - TAKES TIME!
 ```!runaway``` | CPU time of each thread
 
 # CLR Structure
