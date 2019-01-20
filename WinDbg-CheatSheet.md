@@ -6,12 +6,14 @@ Command | Usage
 ```.loadby sos mscorwks``` | Load SOS extension by path where  mscorwks loaded
 ```.loadby sos clr``` | Same as above. mscorwks renamed to clr from .Net 4.0
 ```.cordll -u -l -ve``` | Makes an attempt to load matching version from local machine (It may fail!)
-```.load c:\sosex``` | loads sosex extension
+```.load c:\sosex``` | Loads sosex extension
 ```.unload``` | Unloads  extension
 ```.sympath``` | Content in the second column
-```.sympath c:\mysymbols``` | Set symbols path if you have not set it in environment
-```.sympath**+** c:\mysymbols2``` | Append another symbol path 
-```.reload``` | reloads symbols 
+```.sympath c:\mysymbols``` | Sets symbols path if you have not set it in environment
+```.sympath+ c:\mysymbols2``` | Append another symbol path 
+```.reload``` | Reloads symbols 
+```!help <command>``` | Get more information about a command
+
 
 
 
