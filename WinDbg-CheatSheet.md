@@ -1,7 +1,7 @@
 # Loading extension and symbols
 
 Command | Usage 
----------------------     | ----- 
+------  | ----- 
 ```.load C:\Windows\Microsoft.NET\Framework\v4.0.30319``` | Load SOS extension for  .NET 4.0
 ```.loadby sos mscorwks``` | Load SOS extension by path where  mscorwks loaded
 ```.loadby sos clr``` | Same as above. mscorwks renamed to clr from .Net 4.0
@@ -15,13 +15,27 @@ Command | Usage
 ```!help <command>``` | Get more information about a command
 
 
+# Object Inspection
+
+Command | Usage 
+------- | ----- 
+```!do <address>``` | Dumps a single reference object
+```!da <address>``` | Dumps an array object
+```!GCRoot``` | Dumps reference chain of an object
+``` !mdv``` | Display local variables
+```!strings`` | Dumps out all the strings
+
+
+
+
 
 
 # Code and Threads
 
 Command | Usage 
----------------------     | ----- 
+---     | ----- 
 ```!Threads [-live] [-special]``` | Show managed threads
+```!mdso ``` | Dumps object references on the stack and in CPU registers in the current context (SOSEX)
 
 
 
