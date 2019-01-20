@@ -23,8 +23,8 @@ Command | Usage
 ```!da <address>``` | Dumps an array object
 ```!GCRoot``` | Dumps reference chain of an object
 ``` !mdv``` | Display local variables
-```!strings`` | Dumps out all the strings
-
+```!strings``` | Dumps out all the strings
+```!refs <addr>``` | Displays all references from and to the specified object (sosex)
 
 
 
@@ -35,7 +35,36 @@ Command | Usage
 Command | Usage 
 ---     | ----- 
 ```!Threads [-live] [-special]``` | Show managed threads
-```!mdso ``` | Dumps object references on the stack and in CPU registers in the current context (SOSEX)
+```!clrstack [-a] [-p] [-l]``` | Display the managed call stack of the current thread
+```!mdso``` | Dumps object references on the stack and in CPU registers in the current context (SOSEX)
+```!runaway``` | CPU time of each thread
+
+# CLR Structure
+
+Command | Usage 
+---     | ----- 
+```!DumpDomain``` | Dumps out application domain
+```!Threadpool``` | Dumps out information about CLR thread pool
+```!DumpIL``` | Dumps the IL for the specified address
+
+
+# Diagnostics
+
+Command | Usage 
+---     | ----- 
+```!VerifyHeap``` | Validates Managed Heap integrity
+```!GCHandles``` | Shows all hanldes in the process
+```!GCHandleLeaks``` | Attempts to find leaked handles
+
+
+
+# Others
+Command | Usage 
+------- | ----- 
+```.cls``` | Clear screen
+```~*e <command>``` | Execute command for all threads - For example: ~*e!clrstack
+
+
 
 
 
