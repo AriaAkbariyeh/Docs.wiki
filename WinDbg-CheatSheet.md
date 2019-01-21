@@ -12,6 +12,7 @@ Command | Usage
 ```.sympath c:\mysymbols``` | Sets symbols path if you have not set it in environment
 ```.sympath+ c:\mysymbols2``` | Append another symbol path 
 ```.reload``` | Reloads symbols 
+```.chain``` | list extensions dlls
 
 
 
@@ -38,7 +39,8 @@ Command | Usage
 ```~<thread id>s``` | Set active thread
 ```!Threads [-live] [-special]``` | Show managed threads
 ```!clrstack [-a] [-p] [-l]``` | Display the managed call stack of the current thread
-```Kb [number]``` | Unmanaged stack with arguments (kb4 limits stack to 4 frames)
+```K``` or ```Kb [number]``` | Unmanaged stack with arguments (kb4 limits stack to 4 frames)
+```!dumpstack``` | view combined unmanaged & managed call stack
 ```!dumpheap [-stat][-type]...``` | What\amount of objects and their taken space in the managed heap
 ```!DumpHeap -thinlock``` | Show all the thin locks
 ```!syncblk ``` | Show all sync blocks that are owned by the current thread 
