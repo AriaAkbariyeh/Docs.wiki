@@ -12,7 +12,7 @@ Command | Usage
 ```.sympath c:\mysymbols``` | Sets symbols path if you have not set it in environment
 ```.sympath+ c:\mysymbols2``` | Append another symbol path 
 ```.reload``` | Reloads symbols 
-```!help <command>``` | Get more information about a command
+
 
 
 # Object Inspection
@@ -21,9 +21,9 @@ Command | Usage
 ------- | ----- 
 ```!do <address>``` | Dumps a single reference object
 ```!da <address>``` | Dumps an array object
-```!GCRoot``` | Dumps reference chain of an object
 ``` !mdv``` | Display local variables
 ```!strings``` | Dumps out all the strings
+```!GCRoot``` | Dumps reference chain of an object
 ```!refs <addr>``` | Displays all references from and to the specified object (sosex)
 ```!gcgen <objectAddr>``` | Displays the GC generation of the specified object (sosex)
 
@@ -41,6 +41,14 @@ Command | Usage
 ```!eeheap -gc``` | Get managed heap sizes
 ```!dumpgen <genNum>``` | Dumps the contents of the specified generation (sosex) - TAKES TIME!
 ```!runaway``` | CPU time of each thread
+```!VerifyHeap``` | Validates Managed Heap integrity
+```!GCHandles``` | Shows all hanldes in the process
+```!GCHandleLeaks``` | Attempts to find leaked handles
+```!finalizequeue``` | All the object that are in finalize queue
+```!finq [genNum] [-stat]``` | Displays objects in the finalization queue (sosex)
+```!frq [-stat]``` | Display objects in the Freachable queue (sosex)
+
+
 
 # CLR Structure
 
@@ -51,13 +59,8 @@ Command | Usage
 ```!DumpIL``` | Dumps the IL for the specified address
 
 
-# Diagnostics
 
-Command | Usage 
----     | ----- 
-```!VerifyHeap``` | Validates Managed Heap integrity
-```!GCHandles``` | Shows all hanldes in the process
-```!GCHandleLeaks``` | Attempts to find leaked handles
+
 
 
 
@@ -66,6 +69,7 @@ Command | Usage
 ------- | ----- 
 ```.cls``` | Clear screen
 ```~*e <command>``` | Execute command for all threads - For example: ~*e!clrstack
+```!help <command>``` | Get more information about a command
 
 
 
