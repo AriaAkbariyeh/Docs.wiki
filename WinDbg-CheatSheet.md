@@ -34,6 +34,8 @@ Command | Usage
 
 Command | Usage 
 ---     | ----- 
+```~``` | all threads
+```~<thread id>s``` | Set active thread
 ```!Threads [-live] [-special]``` | Show managed threads
 ```!clrstack [-a] [-p] [-l]``` | Display the managed call stack of the current thread
 ```Kb [number]``` | Unmanaged stack with arguments (kb4 limits stack to 4 frames)
