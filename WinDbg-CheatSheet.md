@@ -36,7 +36,10 @@ Command | Usage
 ---     | ----- 
 ```!Threads [-live] [-special]``` | Show managed threads
 ```!clrstack [-a] [-p] [-l]``` | Display the managed call stack of the current thread
+```Kb [number]``` | Unmanaged stack with arguments (kb4 limits stack to 4 frames)
 ```!dumpheap [-stat][-type]...``` | What\amount of objects and their taken space in the managed heap
+```!DumpHeap -thinlock``` | Show all the thin locks
+```!syncblk ``` | Show all sync blocks that are owned by the current thread 
 ```!mdso``` | Dumps object references on the stack and in CPU registers in the current context (SOSEX)
 ```!eeheap -gc``` | Get managed heap sizes
 ```!dumpgen <genNum>``` | Dumps the contents of the specified generation (sosex) - TAKES TIME!
@@ -47,6 +50,10 @@ Command | Usage
 ```!finalizequeue``` | All the object that are in finalize queue
 ```!finq [genNum] [-stat]``` | Displays objects in the finalization queue (sosex)
 ```!frq [-stat]``` | Display objects in the Freachable queue (sosex)
+```!dlk [-d]``` | Displays deadlocks between SyncBlocks and/or ReaderWriterLocks, only managed (sosex)
+
+
+
 
 
 
