@@ -1,4 +1,4 @@
-# There are different ways for collecting memory dumps from Azure Web Applications. Here are a few ways you can do it:
+## Here are a few ways to collect memory dumps from Azure web apps :
 
 ### 1. [Collecting Full Memory Dumps from Azure WebApps using KUDU Process Explorer](https://www.youtube.com/watch?v=_zWcPt7eI3E)
 ### 2. [Collecting Full Memory Dumps from Azure WebApps using ProcDump (sysinternals)](https://www.youtube.com/watch?v=mkFN4jG1RcY)
