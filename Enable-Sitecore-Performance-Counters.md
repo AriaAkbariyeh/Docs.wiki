@@ -4,7 +4,7 @@ Here are some steps I took before being able to see performance counter entries 
 
 **(Step 1):** Changed the IIS application pool identity of my application from "ApplicationPoolIdentity" to "Network Service" as ApplicationPoolIdentity creates a virtual user which does not have access to "performance monitor users" and "performance log users" groups. 
 
-**(Step 2):** Open "Computer management" > "Local Users and Groups" > "Groups" >  and  Now 'Add' the application pool user account (in my case:Network Service) to "Performance Monitor Uses" and "Performance Log Users" groups.
+**(Step 2):** Open "Computer management" > "Local Users and Groups" > "Groups" >  and 'Add' the application pool user account (in my case: Network Service) to "Performance Monitor Uses" and "Performance Log Users" groups.
 
 **(Step 3):** Reload performance counters:
 
