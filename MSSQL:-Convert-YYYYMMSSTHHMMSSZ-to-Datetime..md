@@ -10,7 +10,7 @@ Running the below SELECT query against your master database pulls all media item
 3. Publish Restriction's end date is set to some time before current time
 
  
-
+```
 SELECT *
 FROM [database_master].[dbo].[versionedFields]
 WHERE FieldId = '{4C346442-E859-4EFD-89B2-44AEDF467D21}'
@@ -20,3 +20,4 @@ And ItemID IN (SELECT ID
 FROM [database_master].[dbo].[Items]
 WHERE TemplateID = '{DAF085E8-602E-43A6-8299-038FF171349F}'
 OR TemplateID = '{EB3FB96C-D56B-4AC9-97F8-F07B24BB9BF7}'
+```
