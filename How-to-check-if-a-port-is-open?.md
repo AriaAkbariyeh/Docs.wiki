@@ -6,3 +6,8 @@ Use the netstat -anp | find "port number" command to find whether a port is occu
 You have to put : before port number to get the actual output
 
 Ex netstat -anp | find ":8080"
+
+
+Use the following command for windows 10:
+
+"netstat -ano|findstr "port no"
