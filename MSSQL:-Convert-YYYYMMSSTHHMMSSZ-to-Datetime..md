@@ -15,7 +15,7 @@ SELECT *
 FROM [database_master].[dbo].[versionedFields]
 WHERE FieldId = '{4C346442-E859-4EFD-89B2-44AEDF467D21}'
 And Value <> ''
-And **CONVERT(DATETIME,STUFF(STUFF(STUFF(Replace(Replace(Value,'T',''),'Z',''),13,0,':'),11,0,':'),9,0,' ')) < CURRENT_TIMESTAMP**
+And CONVERT(DATETIME,STUFF(STUFF(STUFF(Replace(Replace(Value,'T',''),'Z',''),13,0,':'),11,0,':'),9,0,' ')) < CURRENT_TIMESTAMP
 And ItemID IN (SELECT ID
 FROM [database_master].[dbo].[Items]
 WHERE TemplateID = '{DAF085E8-602E-43A6-8299-038FF171349F}'
