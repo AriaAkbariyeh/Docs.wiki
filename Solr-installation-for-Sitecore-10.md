@@ -28,20 +28,20 @@ Generate Certificate"
 
 4.Move keystore and certificate to Solr C:\solr\solr-8.4.0\server\etc 
 
-5. Install Certificate into “Trusted Root Certification Authorities”
+5.Install Certificate into “Trusted Root Certification Authorities”
 
 
-6. Enable SSL in Solr C:\Program Files\solr-8.4.0\bin\solr.in.cmd
+6.Enable SSL in Solr C:\Program Files\solr-8.4.0\bin\solr.in.cmd
 [Uncomment properties starting with SOLR_SSL*:]
 
 
-7. Test Secure Solr from command line and browser again
+7.Test Secure Solr from command line and browser again
 
 
 
-8. Download NSSM https://nssm.cc/download
-9. Extract NSSM.exe in C:\Program Files
-10. Run NSSM: C:\Program Files\nssm.exe Install Solr840
+8.Download NSSM https://nssm.cc/download
+9.Extract NSSM.exe in C:\Program Files
+10.Run NSSM: C:\Program Files\nssm.exe Install Solr840
 
 Start the window service if not started. 
 
@@ -51,4 +51,4 @@ Startup directory- c:\Program Files\solr-8.4.0\bin (Point it to your SOLR 8.4.0\
 
 Arguments: start -f -p 8983 (port on which SOLR will run)
 
-11. Solr Configuration is completed. browse https://localhost:8983
+11.Solr Configuration is completed. browse https://localhost:8983
