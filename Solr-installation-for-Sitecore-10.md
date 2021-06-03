@@ -2,7 +2,8 @@ Solr Manual Installation Steps:
 1. Install Java OpenJDK Version 9.0.4 (64-bit) 
 https://www.oracle.com/java/technologies/javase/javase9-archive-downloads.html
 
-2. Set JAVA_HOME environment variable
+2. Set JAVA_HOME environment variable:
+C:\Program Files\Java\jre-9.0.4
 
 2. Download SOLR 8.4
 https://archive.apache.org/dist/lucene/solr/8.4.0/
