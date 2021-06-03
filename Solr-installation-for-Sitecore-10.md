@@ -37,16 +37,18 @@ Generate Certificate"
 
 7. Test Secure Solr from command line and browser again
 
-8. Setup Solr to run as a Windows service 
 
- Download NSSM https://nssm.cc/download 
 
-Start the window service if not started a. 
+8. Download NSSM https://nssm.cc/download
+9. Extract NSSM.exe in C:\Program Files
+10. Run NSSM: C:\Program Files\nssm.exe Install Solr840
 
-Path – c:\solr\solr-8.4.0\bin\solr.cmd (Point to solr.cmd from in your installed SOLR 8.4.0\bin folder. 
+Start the window service if not started. 
 
-Startup directory- c:\solr\solr-8.4.0\bin (Point it to your SOLR 8.4.0\bin folder) 
+Path – c:\Program Files\solr-8.4.0\bin\solr.cmd (Point to solr.cmd from in your installed SOLR 8.4.0\bin folder. 
 
-Arguments – start -f -p 8983 (port on which SOLR will run)
+Startup directory- c:\Program Files\solr-8.4.0\bin (Point it to your SOLR 8.4.0\bin folder) 
 
-9. Solr Configuration is completed. browse https://localhost:8983
+Arguments: start -f -p 8983 (port on which SOLR will run)
+
+11. Solr Configuration is completed. browse https://localhost:8983
